@@ -1,13 +1,8 @@
-Copyright 2017 Adam Jacobs and Olle Berglöf.
+Copyright © 2017 Adam Jacobs and Olle Berglöf
+All rights reserved.
 
-Licensed under the Apache License, Version 2.0. 
-You may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+Please note that default copyright laws apply to the contents of this repository.
+See https://help.github.com/articles/open-source-licensing/ for more information.
 
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+You are not to use the content of this repository without the expressed consent of Adam Jacobs and Olle Berglöf.
+Please email adamjacobs@adamjacobs.se or oberglof@kth.se if you wish to use the contents of this repository.
